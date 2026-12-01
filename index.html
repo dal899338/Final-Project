@@ -1,55 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <title>🍎🧃 Digital Picnic</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🍎🧃 Digital Picnic</title>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
+<body>
 
-<body> 
+  <h1 class="title">Digital Picnic ⋆˚꩜｡</h1>
 
-<section class="text-content">
-    <h1 class="main-title"> 
-      Digital Picnic </h1>
+  <!-- Basket -->
+  <div class="basket-container">
+    <button id="basket-btn" class="basket-btn" aria-label="Picnic Basket">
+      <img id="basket" src="assets/img/basket-closed.png" alt="Picnic Basket">
+    </button>
+  </div>
 
-<!-- Apple, Banana, and Juice Box hover ⋆˚꩜｡-->
+  <!-- Food Items -->
+<div id="food-row" class="food-row hidden">
+  <button class="food-btn" id="apple-btn" aria-label="Apple">
+    <img id="apple-img" src="assets/img/apple.png" alt="Apple">
+  </button>
 
-    <div class="apple">
-        <img src="assets/img/apple.png" alt="Apple" class="food-itemapple">
-    </div>
+  <button class="food-btn" id="banana-btn" aria-label="Banana">
+    <img id="banana-img" src="assets/img/banana.png" alt="Banana-img" class="food-item" id="banana">
+  </button>
 
-    <div class="banana">
-        <img src="assets/img/banana.png" alt="Banana" class="food-itembanana">
-    </div>
-
-    <div class="juicebox">
-        <img src="assets/img/juicebox.png" alt="Juice Box" class="food-itemjuice">
-    </div>
-
-    <div class="basket-container">
-        <img src="assets/img/basket-closed.png" alt="Picnic Basket" class="basket" id="basket">
-    </div>
-
-<div>
-    <p class="instruction-text">Click the basket to open! </p>
+  <button class="food-btn" id="juicebox-btn" aria-label="Juicebox">
+    <img id="juicebox-img" src="assets/img/juicebox.png" alt="Juicebox" class="food-item" id="juicebox">
+  </button>
 </div>
 
-<!-- Opening picnic basket -->
-<script>
-function changeImage() {
-    const img = document.getElementById("basket");
-    if (img.src = "assets/img/basket-closed.png") {
-        img.src = "assets/img/basket-open.png";
-    } else {
-        img.src = "assets/img/basket-closed.png";
-    }
-}
-document.getElementById("basket").addEventListener("click", changeImage);
+  <!-- Instruction -->
+  <p id="instruction" class="instruction">Click the basket to open!</p>
 
-</script>
-
-</section>
-
+  <script src="assets/js/script.js"></script>
 </body>
 </html>
