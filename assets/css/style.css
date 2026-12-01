@@ -1,105 +1,122 @@
-h1 {
-    font-family: 'Helvetica Neue'; 
-    color: #fff49d;
-    height: 60vh;
-    font-size: 4rem;
-    font-weight: 800;
-    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
-}
-
 body {
-    background-image: url('../img/blanket.jpg'); 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    height: 100vh;
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url('../img/blanket.png');
+  background-size: cover;
+  background-position: center;
+  font-family: sans-serif;
 }
 
-.basket-container {
-    max-width: 300px;
-    width: 100%;
-    margin: auto;
-    margin-top: 20px;
+.title {
+  font-family: 'Helvetica Neue'; 
+  color: #fce883;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 20px;
 }
 
-.scene-container {
-    position: relative;
-    width: 800px;
-    height: 600px;
+#basket {
+  width: 350px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
 }
 
-p {
-    text-align: center;
-    margin-top: 100px;
-    font-family: 'sans-serrif';
-    height: 10vh;
-    font-size: 2.3rem;
-    color: #ffec84;
-    font-weight: bold;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+#basket:hover {
+  transform: scale(1.10);
 }
 
-.basket {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 400px;
-    transition: transform 0.3s;
-}
-
-.basket:hover {
-    transform: translate(-50%, -50%) scale(1.05);
+/* Keeps text in place */
+.food-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  height: 100px; 
+  margin-top: 20px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
 .food-item {
-    position: absolute;
-    width: 90px;
-    transition: transform 0.2s, opacity 0.3s;
+  width: 75px;
+  height: auto;
+  cursor: pointer; 
+  transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-.food-item:hover {
-    transform: translate(-50%, -50%) scale(1.05);
+.food-item:not(.eaten):hover {
+  transform: scale(1.20);
 }
 
-
-.apple {
-    width: 100px;
+.eaten {
+  transform: scale(0);
+  opacity: 0;
+  pointer-events: none;
 }
 
-.apple img {
-    float: left;
-    margin-left: 0px 0px 0px 30px;
-    width: 100px;
-    height: 90px;
+.hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(15px);
 }
 
-.apple:hover {
-    transform: rotateX(2.3deg) rotateY(2deg) scale(1.02);
+.instruction {
+  color: #fce883;
+  font-family: 'Helvetica Neue';
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-top: 15px;
+  text-align: center;
 }
 
-.banana img {
-    float: left;
-    margin-left: 0px 10px 10px 80px;
-    width: 100px;
-    height: 90px; 
+/* Transparent images */
+.basket-btn, .food-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  position: relative;
+  z-index: 10;
+  transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-.banana:hover {
-    transform: rotateX(2.3deg) rotateY(2deg) scale(1.02);
+/* Accessibility Keyboard */
+.basket-btn img {
+  width: 350px;
+  display: block;
+  pointer-events: none;
+  transition: transform 0.2s ease;
 }
 
-.juicebox img {
-    float: left;
-    margin-right: 0px 0px 0px 40px;
-    width: 120px;
-    height: 100px; 
+.food-btn img {
+  width: 75px;
+  height: auto;
+  transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-.juicebox:hover {
-    transform: rotateX(2.3deg) rotateY(2deg) scale(1.02);
+/* Hover for mouse users */
+.basket-btn:hover img {
+  transform: scale(1.03);
+}
+
+.food-btn:not(.eaten):hover img {
+  transform: scale(1.20);
+}
+
+/* Accessibility */
+.basket-btn:focus-visible, .food-btn:focus-visible {
+  outline: 4px solid #f6f0d3;
+  outline-radius: 4px;
+  border-radius: 9px;
+}
+
+.eaten {
+  transform: scale(0);
+  opacity: 0;
+  pointer-events: none;
 }
