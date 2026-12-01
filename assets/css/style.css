@@ -101,7 +101,7 @@ body {
 
 /* Hover for mouse users */
 .basket-btn:hover img {
-  transform; scale(1.03);
+  transform: scale(1.03);
 }
 
 .food-btn:not(.eaten):hover img {
