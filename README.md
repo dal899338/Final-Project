@@ -16,4 +16,4 @@ Credits:
 Stock images of the basket and food items. Audio used from the Webkinz' Arcade Game "Ant Mania 2" 
 
 AI Use Note: 
-Gemini AI was used in helping code the css and javascript, while I reviewed the information it gave me. Specifically helped me understand the clicking on the basket and food items and how that translates to a different image.
+Gemini AI was used in helping code the css and javascript, while I reviewed the information it gave me. Specifically helped me understand the clicking on the basket and food items and how that translates to a different image. I checked if the images were correct and transitions were set to the correct numbers.
