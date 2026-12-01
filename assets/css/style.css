@@ -5,7 +5,7 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-image: url('../img/blanket.png');
+  background-image: url('.../img/blanket.png');
   background-size: cover;
   background-position: center;
   font-family: sans-serif;
@@ -30,7 +30,6 @@ body {
   transform: scale(1.10);
 }
 
-/* Keeps text in place */
 .food-row {
   display: flex;
   justify-content: center;
@@ -74,7 +73,6 @@ body {
   text-align: center;
 }
 
-/* Transparent images */
 .basket-btn, .food-btn {
   background: none;
   border: none;
@@ -85,7 +83,6 @@ body {
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-/* Accessibility Keyboard */
 .basket-btn img {
   width: 350px;
   display: block;
@@ -99,7 +96,6 @@ body {
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-/* Hover for mouse users */
 .basket-btn:hover img {
   transform: scale(1.03);
 }
@@ -108,7 +104,6 @@ body {
   transform: scale(1.20);
 }
 
-/* --- ACCESSIBILITY FOCUS RING --- */
 .basket-btn:focus-visible, .food-btn:focus-visible {
   outline: 4px solid #f6f0d3;
   outline-radius: 4px;
