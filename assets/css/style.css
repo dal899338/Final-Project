@@ -101,14 +101,14 @@ body {
 
 /* Hover for mouse users */
 .basket-btn:hover img {
-  transform: scale(1.03);
+  transform; scale(1.03);
 }
 
 .food-btn:not(.eaten):hover img {
   transform: scale(1.20);
 }
 
-/* Accessibility */
+/* --- ACCESSIBILITY FOCUS RING --- */
 .basket-btn:focus-visible, .food-btn:focus-visible {
   outline: 4px solid #f6f0d3;
   outline-radius: 4px;
